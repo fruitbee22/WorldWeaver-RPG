@@ -1,0 +1,78 @@
+{
+  "schema": "worldweaver-dialogue-proposal-1",
+  "version": "1.0.0",
+  "source": "dialogue/scenes/002-exploring-the-farmhouse.md",
+  "entry": "system",
+  "nodes": [
+    {
+      "id": "system",
+      "heading": "💬 The System"
+    },
+    {
+      "id": "shutters",
+      "heading": "🪟 The Shutters",
+      "once": "shutters_open"
+    },
+    {
+      "id": "notebook",
+      "heading": "📖 The Notebook",
+      "once": "notebook_read",
+      "effects": [
+        {
+          "unlock": "journal"
+        },
+        {
+          "journal": "The Previous Keeper's Notebook"
+        }
+      ]
+    },
+    {
+      "id": "cupboard",
+      "heading": "🗄️ The Cupboard & Kitchen",
+      "once": "cupboard_looted",
+      "effects": [
+        {
+          "items": {
+            "Honey": 1,
+            "Dried Apple": 3,
+            "Mint Tea": 1,
+            "Salt": 1,
+            "Rusty Hand Axe": 1,
+            "Battered Hoe": 1,
+            "Dented Watering Can": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "heading": "🚪 The Front Door",
+      "once": "porch_reached",
+      "effects": [
+        {
+          "consumeIfPresent": "Dried Apple",
+          "energy": 5,
+          "cap": 100
+        },
+        {
+          "complete": "a_new_beginning",
+          "exp": 100,
+          "items": {
+            "Starter Seed Pouch": 1
+          },
+          "seeds": 6
+        },
+        {
+          "activate": "first_steps"
+        }
+      ],
+      "choices": [
+        "field",
+        "barn",
+        "well",
+        "path",
+        "floorboard"
+      ]
+    }
+  ]
+}
