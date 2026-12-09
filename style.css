@@ -9,3 +9,5 @@ html{min-height:100%;overflow-y:auto}body{min-height:100dvh;overflow-y:auto;over
 #checkUpdate{font-size:11px;min-height:30px;padding:4px 8px}#updatePrompt[hidden]{display:none}#updatePrompt{position:fixed;z-index:200;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:480px;margin:auto;background:#304c3b;border:1px solid #d9bf83;border-radius:12px;padding:16px;box-shadow:0 4px 24px #0008}#applyUpdate{background:#e4c17e;color:#30291e;font-weight:bold}#updatePrompt button{margin:4px}
 
 #updateStatus{display:block;font-size:11px}#forceUpdate{font-size:11px;min-height:30px;padding:4px 8px}
+
+.portrait-dialog{display:flex;gap:16px;align-items:center}.portrait{width:46%;max-height:48dvh;object-fit:contain;border:2px solid #c8ad78;border-radius:12px;background:#49392d}.portrait-dialog h2{margin:0;color:#f2d49b}.hearts{color:#e9ad83;overflow-wrap:anywhere}.speech{font-size:17px;line-height:1.6;background:#354e3c;border:1px solid #83936c;padding:16px;border-radius:12px}.panel-content #gift,.panel-content #trade,.panel-content #bye{display:block;width:100%;margin:8px 0}
