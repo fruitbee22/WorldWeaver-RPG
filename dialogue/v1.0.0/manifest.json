@@ -1,0 +1,89 @@
+{
+  "version": "1.0.0",
+  "status": "integration_pending",
+  "entry": "opening",
+  "sourceCheckpoint": "dialogue/checkpoints/004-slot-1.1.md",
+  "checkpoint": {
+    "slot": "1.1",
+    "parent": "canon",
+    "time": "06:41",
+    "day": 1,
+    "location": "north_field",
+    "level": 1,
+    "exp": 100,
+    "energy": 100,
+    "gold": 50,
+    "inventory": {
+      "Honey": 1,
+      "Dried Apple": 2,
+      "Mint Tea": 1,
+      "Salt": 1,
+      "Rusty Hand Axe": 1,
+      "Battered Hoe": 1,
+      "Dented Watering Can": 1,
+      "Starter Seed Pouch": 1
+    },
+    "seeds": 6,
+    "quest": "first_steps",
+    "unlocked": [
+      "status",
+      "quests",
+      "inventory",
+      "skills",
+      "relationships",
+      "journal"
+    ],
+    "journal": [
+      "The Previous Keeper's Notebook",
+      "Field soil scan"
+    ]
+  },
+  "hubs": {
+    "inside": [
+      "system",
+      "shutters",
+      "notebook",
+      "cupboard",
+      "door"
+    ],
+    "outside": [
+      "field",
+      "barn",
+      "well",
+      "floorboard",
+      "path"
+    ],
+    "conversation": [
+      "hedge",
+      "moved_in",
+      "haunted",
+      "help_offer"
+    ]
+  },
+  "commands": {
+    "[BRANCH]": "snapshot canon and enter sandbox",
+    "[RESUME]": "restore canon",
+    "[LOAD 1.1]": "restore branch checkpoint"
+  },
+  "unwrittenTargets": [
+    "clear",
+    "chamomile",
+    "stump",
+    "east_wall",
+    "introduce",
+    "wait",
+    "accept_help",
+    "buns",
+    "lights",
+    "bram",
+    "decline_help"
+  ],
+  "unwrittenPolicy": "Show choice as pending content; do not mutate state or invent outcome. Return to current hub.",
+  "customActionPolicy": "Require engine dispatcher; no automatic invented effects.",
+  "npcIds": [
+    "pip",
+    "fenn",
+    "posy"
+  ],
+  "relationshipPolicy": "friendship_only for children"
+}
