@@ -15,3 +15,5 @@ html{min-height:100%;overflow-y:auto}body{min-height:100dvh;overflow-y:auto;over
 .friend-row{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #71806a}.friend-row img{width:64px;height:80px;object-fit:cover;object-position:top;border-radius:8px}.friend-row p{margin:4px 0}nav{flex-wrap:wrap}nav button{min-width:64px}
 
 .romance-hearts{color:#f1a0ad;letter-spacing:2px;margin:6px 0}
+
+.conversation-portrait{display:block;width:min(70%,320px);height: min(42dvh,400px);max-height:none;object-fit:contain;margin:0 auto 10px}#conversationChoices button{display:block;width:100%;margin:8px 0}
