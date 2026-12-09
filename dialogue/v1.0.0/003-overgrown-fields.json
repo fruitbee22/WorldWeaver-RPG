@@ -1,0 +1,28 @@
+{
+  "schema": "worldweaver-dialogue-proposal-1",
+  "version": "1.0.0",
+  "source": "dialogue/scenes/003-overgrown-fields.md",
+  "entry": "field_branch",
+  "nodes": [
+    {
+      "id": "field_branch",
+      "source": "full",
+      "effects": [
+        {
+          "snapshot": "canon",
+          "branch": "1.1"
+        },
+        {
+          "journal": "Field soil scan"
+        }
+      ],
+      "choices": [
+        "clear",
+        "chamomile",
+        "stump",
+        "east_wall",
+        "porch"
+      ]
+    }
+  ]
+}
