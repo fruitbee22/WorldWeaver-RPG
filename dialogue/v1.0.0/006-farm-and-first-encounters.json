@@ -1,0 +1,66 @@
+{
+  "schema": "worldweaver-dialogue-proposal-1",
+  "version": "1.0.0",
+  "source": "dialogue/scenes/006-farm-and-first-encounters.md",
+  "entry": "field",
+  "nodes": [
+    {
+      "id": "field",
+      "heading": "🌾 The Field",
+      "effects": [
+        {
+          "journal": "Field soil scan"
+        }
+      ]
+    },
+    {
+      "id": "barn",
+      "heading": "🏚️ The Barn",
+      "once": "barn_seen",
+      "effects": [
+        {
+          "discover": "barn"
+        },
+        {
+          "discover": "hen"
+        }
+      ]
+    },
+    {
+      "id": "well",
+      "heading": "🕳️ The Well",
+      "effects": [
+        {
+          "discover": "sealed_well"
+        }
+      ]
+    },
+    {
+      "id": "floorboard",
+      "heading": "🔍 The Floorboard",
+      "once": "floorboard_looted",
+      "effects": [
+        {
+          "items": {
+            "Brass Key": 1
+          }
+        },
+        {
+          "journal": "Under the Floorboard"
+        }
+      ]
+    },
+    {
+      "id": "path",
+      "heading": "🛤️ The Path",
+      "once": "children_met",
+      "choices": [
+        "introduce",
+        "hedge",
+        "moved_in",
+        "haunted",
+        "wait"
+      ]
+    }
+  ]
+}
