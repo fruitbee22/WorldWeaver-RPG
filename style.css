@@ -17,3 +17,4 @@ html{min-height:100%;overflow-y:auto}body{min-height:100dvh;overflow-y:auto;over
 .romance-hearts{color:#f1a0ad;letter-spacing:2px;margin:6px 0}
 
 .conversation-portrait{display:block;width:min(70%,320px);height: min(42dvh,400px);max-height:none;object-fit:contain;margin:0 auto 10px}#conversationChoices button{display:block;width:100%;margin:8px 0}
+.dialogue-old{font-size:.85rem;opacity:.75;margin:.35rem 0}.dialogue-player{font-size:.9rem;background:#e5e8d9;color:#26392e;border-radius:9px;padding:.5rem;margin:.35rem 0;text-align:right}#dialogueTrail{max-height:24vh;overflow:auto}#conversationChoices button{display:block;width:100%;margin:.4rem 0;text-align:left}
