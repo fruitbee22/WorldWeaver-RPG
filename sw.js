@@ -1,4 +1,4 @@
-const CACHE='worldweaver-rpg-022';const FILES=['./index.html','./style.css?v=022','./game.js?v=022','./updater.js?v=022'];
+const CACHE='worldweaver-rpg-022a';const FILES=['./index.html','./style.css?v=022a','./game.js?v=022a','./updater.js?v=022a'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(u=>new Request(u,{cache:'reload'}))))));
 self.addEventListener('message',e=>{if(e.data?.type==='SKIP_WAITING')self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('worldweaver-rpg-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
