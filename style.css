@@ -13,3 +13,5 @@ html{min-height:100%;overflow-y:auto}body{min-height:100dvh;overflow-y:auto;over
 .portrait-dialog{display:flex;gap:16px;align-items:center}.portrait{width:46%;max-height:48dvh;object-fit:contain;border:2px solid #c8ad78;border-radius:12px;background:#49392d}.portrait-dialog h2{margin:0;color:#f2d49b}.hearts{color:#e9ad83;overflow-wrap:anywhere}.speech{font-size:17px;line-height:1.6;background:#354e3c;border:1px solid #83936c;padding:16px;border-radius:12px}.panel-content #gift,.panel-content #trade,.panel-content #bye{display:block;width:100%;margin:8px 0}
 
 .friend-row{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #71806a}.friend-row img{width:64px;height:80px;object-fit:cover;object-position:top;border-radius:8px}.friend-row p{margin:4px 0}nav{flex-wrap:wrap}nav button{min-width:64px}
+
+.romance-hearts{color:#f1a0ad;letter-spacing:2px;margin:6px 0}
