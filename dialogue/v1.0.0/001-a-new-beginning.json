@@ -1,0 +1,33 @@
+{
+  "schema": "worldweaver-dialogue-proposal-1",
+  "version": "1.0.0",
+  "source": "dialogue/scenes/001-a-new-beginning.md",
+  "entry": "opening",
+  "nodes": [
+    {
+      "id": "opening",
+      "source": "full",
+      "choices": [
+        "shutters",
+        "notebook",
+        "door",
+        "cupboard",
+        "system"
+      ],
+      "effects": [
+        {
+          "initialize": {
+            "level": 1,
+            "energy": 100,
+            "maxEnergy": 100,
+            "gold": 50,
+            "bodyAge": 20,
+            "soulAge": 23,
+            "exp": 0,
+            "quest": "a_new_beginning"
+          }
+        }
+      ]
+    }
+  ]
+}
