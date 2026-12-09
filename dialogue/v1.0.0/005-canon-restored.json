@@ -1,0 +1,24 @@
+{
+  "schema": "worldweaver-dialogue-proposal-1",
+  "version": "1.0.0",
+  "source": "dialogue/scenes/005-canon-restored.md",
+  "entry": "porch",
+  "nodes": [
+    {
+      "id": "porch",
+      "source": "full",
+      "effects": [
+        {
+          "restore": "canon"
+        }
+      ],
+      "choices": [
+        "field",
+        "barn",
+        "well",
+        "path",
+        "floorboard"
+      ]
+    }
+  ]
+}
