@@ -1,0 +1,50 @@
+{
+  "schema": "worldweaver-dialogue-proposal-1",
+  "version": "1.0.0",
+  "source": "dialogue/scenes/007-hedge-investigators.md",
+  "entry": "hedge",
+  "nodes": [
+    {
+      "id": "hedge",
+      "start": "You fold your arms",
+      "end": "Their bickering fades",
+      "choices": [
+        "moved_in",
+        "haunted",
+        "introduce",
+        "wait"
+      ]
+    },
+    {
+      "id": "moved_in",
+      "start": "Their bickering fades",
+      "end": "You raise an eyebrow again",
+      "choices": [
+        "hedge",
+        "haunted",
+        "introduce",
+        "wait"
+      ]
+    },
+    {
+      "id": "haunted",
+      "start": "You raise an eyebrow again",
+      "end": "The mole-kin boy is chewing",
+      "choices": [
+        "help_offer"
+      ]
+    },
+    {
+      "id": "help_offer",
+      "start": "The mole-kin boy is chewing",
+      "end": "---",
+      "choices": [
+        "accept_help",
+        "buns",
+        "lights",
+        "bram",
+        "decline_help"
+      ]
+    }
+  ]
+}
